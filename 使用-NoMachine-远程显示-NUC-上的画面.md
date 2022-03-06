@@ -8,7 +8,7 @@ https://www.nomachine.com/
 
 在 NoMachine 上直接打开 Headless 的远程设备会出现黑屏的情况，原因如上所述。
 
-参考官方文档 [Connecting to Linux headless machines with NoMachine](https://knowledgebase.nomachine.com/AR03P00973) 有三种解决方式。我比较倾向于使用第三种，因为其产生的 virtual framebuffer 可以支持任意尺寸的分辨率，所以随意缩放 NoMachine 的显示窗口画面都可以正确显示。
+参考官方文档 [Connecting to Linux headless machines with NoMachine](https://knowledgebase.nomachine.com/AR03P00973) 有三种解决方式。我比较倾向于使用第三种，因为其产生的 virtual framebuffer 可以支持任意尺寸的分辨率，随意缩放 NoMachine 的窗口，画面都可以正确显示。
 
 在 Ubuntu 20.04 上的命令为：
 
