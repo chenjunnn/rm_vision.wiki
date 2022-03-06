@@ -27,3 +27,6 @@ https://www.nomachine.com/
 
 即可实现开机自动关闭 gdm 并重启 nxserver
     
+### Warning
+
+这种方式会导致**连接显示器无法显示画面**，需要通过 `sudo systemctl start gdm` 手动启动 display-manager
