@@ -16,5 +16,14 @@
 
     ```bash
     sudo systemctl enable docker.service
+
     sudo systemctl enable containerd.service
     ```
+
+4. 登录 Github Container registry
+
+    ```shell
+    docker login ghcr.io
+    ```
+    - Username 为 Github 用户名
+    - Password 为具有 `read:packages` 权限的 [PAT](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)
